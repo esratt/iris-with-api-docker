@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+env/
+venv/
+
+# DVC ve modeller
+models/
+data/processed/
+*.dvc
+dvc.lock
+
+# VS Code
+.vscode/

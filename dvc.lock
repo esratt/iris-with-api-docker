@@ -41,8 +41,8 @@ stages:
       size: 11873
     - path: src/model_gelistirme.py
       hash: md5
-      md5: 741575c3b9c1ecd4fd4e6de4c60d4c0c
-      size: 1571
+      md5: 3cb3a66d04a9605a7b5c671ad2132c86
+      size: 1697
     outs:
     - path: data/processed/train_test_scores.json
       hash: md5
@@ -61,8 +61,8 @@ stages:
       size: 11873
     - path: src/best_model_optimize.py
       hash: md5
-      md5: 7631f013868c49e71ef0946ebdb4c329
-      size: 1009
+      md5: 9c5f8c4868ed980a844e232460fb6dd5
+      size: 1031
     outs:
     - path: models/best_model.pkl
       hash: md5

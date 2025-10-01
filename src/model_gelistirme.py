@@ -1,3 +1,4 @@
+#model gelistirme
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
@@ -42,6 +43,8 @@ def train_model():
     with open("data/processed/train_test_scores.json", "w") as f:
         json.dump(metrics, f)
     print("Metrics kaydedildi -> data/processed/train_test_scores.json")
+    # Model eğitmeden önce bu satırı ekle:
+    print("Kullanılan feature'lar:", X.columns.tolist())
 
 if __name__ == "__main__":
     train_model()

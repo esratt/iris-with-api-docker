@@ -1,0 +1,25 @@
+env/
+.git/
+.dvc/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+# .dockerignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.idea/
+.vscode/
+.git/
+*.log
+.DS_Store
+models/iris_model.pkl
+models/best_model.pkl
+data/processed/
